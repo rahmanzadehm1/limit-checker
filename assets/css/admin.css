@@ -1,0 +1,86 @@
+.limit-checker-value {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+.limit-checker-value--good {
+    background: #d4edda;
+    color: #155724;
+}
+
+.limit-checker-value--warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.limit-checker-value--bad {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.limit-checker-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.limit-checker-badge--good {
+    background: #c3e6cb;
+    color: #155724;
+}
+
+.limit-checker-badge--warning {
+    background: #ffeeba;
+    color: #856404;
+}
+
+.limit-checker-badge--bad {
+    background: #f5c6cb;
+    color: #721c24;
+}
+
+.limit-checker-settings td {
+    vertical-align: middle;
+}
+
+.limit-checker-value-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.limit-checker-recommended-hint {
+    font-size: 12px;
+    font-weight: 500;
+    color: #50575e;
+}
+
+.limit-checker-recommended-hint--warning {
+    color: #856404;
+}
+
+.limit-checker-recommended-hint--bad {
+    color: #721c24;
+}
+
+.limit-checker-log {
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ccc;
+    max-height: 400px;
+    overflow: auto;
+}
+
+#limit-checker-tests {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#limit-checker-test-status {
+    margin-top: 12px;
+}
